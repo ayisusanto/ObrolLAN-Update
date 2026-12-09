@@ -1,10 +1,10 @@
-﻿{
-    "version":  "2.5.14",
-    "title":  "Obrol LAN Enterprise Edition v2.5.14",
-    "releaseDate":  "2026-11-25",
-    "changelog":  "Pembaruan TelemetryService, logo resmi Obrol LAN pada installer, footer brand Ayi Labs Â© 2026 ke ayi.web.id, dan stabilitas jaringan.",
+{
+    "version":  "2.5.15",
+    "title":  "Obrol LAN Enterprise Edition v2.5.15",
+    "releaseDate":  "2026-12-09",
+    "changelog":  "Perbaikan bug pesan mendadak hilang (\u003e200 pesan \u0026 sinkronisasi riwayat) serta perbaikan passphrase mismatch di Saluran Umum saat startup dan perubahan kunci.",
     "downloadUrl":  "https://pub-80cc6091cc8d488187970c27d9479c3b.r2.dev/ObrolLAN_Setup.exe",
-    "fileSizeBytes":  83193696,
-    "sha256":  "EFA796C95BB311BA81698622B9BA84B593F7977CEA9E755090A7BFE0E6DF37E3",
+    "fileSizeBytes":  84109488,
+    "sha256":  "c74423775c340f1793ef09ff712eed596b63201c07e65b775c4d8c1046b62e51",
     "mandatory":  false
 }
